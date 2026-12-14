@@ -240,7 +240,7 @@ return
             [1] = {
                 score = {
                     address = 0x60B2,
-                    endian = "little",
+                    endian = "big",
                     format = "bcd",
                     length = 3
                 }
