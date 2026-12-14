@@ -338,6 +338,24 @@ return
             }
         }
     },
+    imsorry = {
+        players = {
+            [1] = {
+                lives = {
+                    address = 0xc04e,
+                    endian = "big",
+                    format = "bin",
+                    length = 1
+                },
+                score = {
+                    address = 0xc05c,
+                    endian = "big",
+                    format = "bcd",
+                    length = 3
+                }
+            }
+        }
+    },
     invaders = {
         players = {
             [1] = {
@@ -370,6 +388,24 @@ return
                     endian = "little",
                     format = "bcd",
                     length = 4
+                }
+            }
+        }
+    },
+    jumpbug = {
+        players = {
+            [1] = {
+                lives = {
+                    address = 0x4219,
+                    endian = "big",
+                    format = "bin",
+                    length = 1
+                },
+                score = {
+                    address = 0x4202,
+                    endian = "big",
+                    format = "digits",
+                    length = 6
                 }
             }
         }
@@ -615,6 +651,24 @@ return
                     endian = "big",
                     format = "bcd",
                     length = 3
+                }
+            }
+        }
+    },
+    paperboy = {
+        players = {
+            [1] = {
+                lives = {
+                    address = 0x0cca,
+                    endian = "big",
+                    format = "bin",
+                    length = 1
+                },
+                score = {
+                    address = 0x0e64,
+                    endian = "big",
+                    format = "bin",
+                    length = 4
                 }
             }
         }
