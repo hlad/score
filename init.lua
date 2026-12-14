@@ -101,6 +101,9 @@ local function get_value(start, length, format, endian, multiplier, addressing)
 		if format == "digits" then
 			value = value + (utils.byte_to_digit(mem:read_u8(i)) * (10^x) | 0)
 		end
+		if format == "digits_airwolf" then
+			value = value + (utils.byte_to_digit_airwolf(mem:read_u8(i)) * (10^x) | 0)
+		end
 		x = x + 1
 	end
 
