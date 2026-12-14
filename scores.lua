@@ -12,6 +12,24 @@ return
             }
         }
     },
+    airwolf = {
+        players = {
+            [1] = {
+                score = {
+                    address = 0xe0ae,
+                    endian = "little",
+                    format = "digits_airwolf",
+                    length = 7
+                },
+                lives = {
+                    address = 0xe0ab,
+                    endian = "little",
+                    format = "bin",
+                    length = 1
+                }
+            }
+        }
+    },
     asteroid = {
         players = {
             [1] = {
@@ -148,6 +166,26 @@ return
                 score = {
                     address = 0x4005,
                     endian = "little",
+                    format = "bcd",
+                    length = 3
+                }
+            }
+        }
+    },
+    crzrally = {
+        players = {
+            [1] = {
+                score = {
+                    address = 0xc1ee,
+                    endian = "big",
+                    format = "bcd",
+                    length = 3
+                }
+            },
+            [2] = {
+                score = {
+                    address = 0xc1f1,
+                    endian = "big",
                     format = "bcd",
                     length = 3
                 }
