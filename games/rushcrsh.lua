@@ -1,0 +1,12 @@
+return {
+        players = {
+            [1] = {
+                score = {
+                    address = 0xB8,
+                    endian = "little",
+                    format = "bcd",
+                    length = 3
+                }
+            }
+        }
+    }

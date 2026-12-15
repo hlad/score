@@ -146,14 +146,20 @@ function score.startplugin()
 	menu = dofile(plugin_path .. "/menu.lua")
 	menu.start()
 
-	scores = loadfile(plugin_path .. "/scores.lua")()
-
 	reset_subscription = emu.add_machine_reset_notifier(function ()
 		local romname = emu.romname()
 		local gamename = emu.gamename()
-		if romname~="___empty" and scores[romname]~=nil then
-			game_config = scores[romname]
+		local filename = plugin_path .. "/games/" .. romname .. ".lua"
+		local file = io.open(filename, "r")
 
+		if file then
+			file:close()
+			game_config = dofile(filename)
+		else
+			game_config = nil
+		end
+
+		if romname~="___empty" and game_config~=nil then
 			if game_config then
 				local score_config = game_config.players
 					and game_config.players[1]
