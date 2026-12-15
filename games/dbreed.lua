@@ -13,6 +13,12 @@ return {
                     format = "bcd",
                     length = 3,
                     multiplier = 100
+                },
+                time = {
+                    address = 0x8895A,
+                    endian = "big",
+                    format = "bcd",
+                    length = 2
                 }
             }
         }
