@@ -43,6 +43,37 @@ return
             }
         }
     },
+    avengers = {
+        players = {
+            [1] = {
+                score = {
+                    address = 0xce91,
+                    endian = "little",
+                    format = "bcd",
+                    length = 3,
+                    multiplier = 10
+                },
+                lives = {
+                    address = 0xc0a4,
+                    endian = "little",
+                    format = "bin",
+                    length = 1
+                },
+                energy = {
+                    address = 0xc41d,
+                    endian = "little",
+                    format = "bin",
+                    length = 1
+                },
+                time = {
+                    address = 0xc0ea,
+                    endian = "little",
+                    format = "bcd",
+                    length = 2
+                }
+            }
+        }
+    },
     bagman = {
         players = {
             [1] = {
@@ -125,6 +156,28 @@ return
                     endian = "little",
                     format = "bcd",
                     length = 3
+                }
+            }
+        }
+    },
+    combatsc = {
+        players = {
+            [1] = {
+                score = {
+                    address = 0x820,
+                    endian = "little",
+                    format = "bcd",
+                    length = 3,
+                    multiplier = 10
+                }
+            },
+            [2] = {
+                score = {
+                    address = 0x823,
+                    endian = "little",
+                    format = "bcd",
+                    length = 3,
+                    multiplier = 10
                 }
             }
         }
@@ -459,6 +512,24 @@ return
             }
         }
     },
+    midres = {
+        players = {
+            [1] = {
+                score = {
+                    address = 0x102178,
+                    endian = "little",
+                    format = "bcd",
+                    length = 4
+                },
+                lives = {
+                    address = 0x102177,
+                    endian = "little",
+                    format = "bin",
+                    length = 1
+                }
+            }
+        }
+    },
     mk = {
         players = {
             [1] = {
@@ -468,6 +539,29 @@ return
                     endian = "little",
                     format = "digits",
                     length = 8
+                },
+                energy = {
+                    address = 0x1051300,
+                    addressing = "bit",
+                    endian = "little",
+                    format = "bin",
+                    length = 1
+                }
+            },
+            [2] = {
+                score = {
+                    address = 0x1051580,
+                    addressing = "bit",
+                    endian = "little",
+                    format = "digits",
+                    length = 8
+                },
+                energy = {
+                    address = 0x10515e0,
+                    addressing = "bit",
+                    endian = "little",
+                    format = "bin",
+                    length = 1
                 }
             }
         }
