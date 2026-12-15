@@ -21,7 +21,7 @@ local cpu, mem
 
 local menu
 
-local fields = {"score", "lives", "energy", "time"}
+local fields = {"score", "lives", "energy", "time", "bombs"}
 
 local game_config
 
